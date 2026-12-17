@@ -1,3 +1,6 @@
+![https://github.com/dmytrostasik-code/DmytroStasik/blob/main/assets/header.jpeg]
+
+
 Hi there, I'm Dmytro Stasik 👋
 
 Python AI & Backend Engineer | UAV & Autonomous Systems
