@@ -84,3 +84,5 @@ Middleware service sitting between the flight controller and companion computer.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=22d3ee)](https://www.linkedin.com/in/dmytro-stasik-148558426)
 [![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=22d3ee)](mailto:dmytrostasik@gmail.com)
+
+[![Dmytro's GitHub stats](https://github-readme-stats.vercel.app/api?username=dmytrostasik-code&show_icons=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=ffffff&hide_border=true)](https://github.com/dmytrostasik-code)
